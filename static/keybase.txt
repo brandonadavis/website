@@ -4,7 +4,7 @@ https://keybase.io/bdavis
 
 I hereby claim:
 
-  * I am an admin of https://subdavis.com
+  * I am an admin of https://brandonadavis.com
   * I am bdavis (https://keybase.io/bdavis) on keybase.
   * I have a public key ASAOb0cW5vErWb_8D1skqgjIN59tfJs-bduRn1mXv2TIpgo
 
@@ -27,7 +27,7 @@ To do so, I am signing this object:
     },
     "service": {
       "entropy": "sPXuss9PWFsf6jlvb/Ts5+KV",
-      "hostname": "subdavis.com",
+      "hostname": "brandonadavis.com",
       "protocol": "https:"
     },
     "type": "web_service_binding",

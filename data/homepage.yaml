@@ -2,25 +2,25 @@ projects:
   - title: "Keepass Tusk"
     subtitle: "JavaScript, Webpack"
     img: "tusk-200w.webp"
-    href: "https://subdavis.com/Tusk"
+    href: "https://brandonadavis.com/Tusk"
     text: "Tusk is a browser extension for filling passwords from a KeePass database stored in the cloud. I didn't start this project (it began as CKP) but I created a fork with a new UI since the original project lost steam. You can install Tusk for Chrome or Firefox. It is currently in maintenance mode."
 
   - title: "Kobo Book Downloader"
     subtitle: "Python, Flask, Tailwind CSS"
     img: "kobodl-200w.webp"
-    href: "https://github.com/subdavis/kobo-book-downloader"
+    href: "https://github.com/brandonadavis/kobo-book-downloader"
     text: "kobodl is a command-line tool and web service to download and remove DRM from books purchased from kobo.com. I forked it from another project to add audiobook support, multi-user support, a web interface, and create proper distribution packages with pypi and docker."
 
   - title: "RSS Glue"
     subtitle: "Python, FastAPI"
     img: "glue-200w.webp"
     text: "Tired of inflexible and flaky RSS digest services, I made my own flaky one. RSS Glue can take arbitrary chronological feeds and merge, digest, filter, and transform them into whatever you like."
-    href: "https://github.com/subdavis/rss-glue"
+    href: "https://github.com/brandonadavis/rss-glue"
 
   - title: "This Website!"
     subtitle: "Hugo, Tailwind"
     img: "site-200w.webp"
-    href: "https://github.com/subdavis/subdavis.github.io"
+    href: "https://github.com/brandonadavis/website"
     text: "This website was built with Hugo and Tailwind CSS. I migrated from Vue.js and Nuxt to simplify the tech stack and eliminate the need for runtime JavaScript. My last personal site was a table-layout throwback intended to render well in text-based browsers like lynx and links."
 
   - title: 'msp.bike'
@@ -32,13 +32,13 @@ projects:
   - title: "WorkspacesIO"
     subtitle: "Python, FastApi, Vue 3"
     img: "wio-200w.webp"
-    href: "https://github.com/subdavis/workspaces-io"
+    href: "https://github.com/brandonadavis/workspaces-io"
     text: "WorkspacesIO was a data management tool built on MinIO, ElasticSearch, and Filestash.app that provides excellent browser and command line interfaces for managing data collections called workspaces. It uses AWS STS tokens to provide coarse-grained access control that allows client tooling to interact directly with the storage backend."
 
   - title: "Hosted Service Configurations"
     subtitle: "Docker, Compose, Traefik"
     img: "selfhosted-200w.webp"
-    href: "https://github.com/subdavis/selfhosted"
+    href: "https://github.com/brandonadavis/selfhosted"
     text: "This is a git repository where I keep compose configurations for all the services I host. It's also a tutorial for how to set these services up, and represents a lot of time and research about how to best configure docker and traefik. /r/selfhosted provided a lot of inspiration."
 
   # - title: "VIAME Dive"

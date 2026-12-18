@@ -1,6 +1,6 @@
 # Personal Site (Hugo)
 
-Source for https://subdavis.com
+Source for https://brandonadavis.com
 
 This is a static personal website built with [Hugo](https://gohugo.io/) and [Tailwind CSS](https://tailwindcss.com/).
 

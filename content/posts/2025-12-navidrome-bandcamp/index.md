@@ -36,9 +36,9 @@ Stuff should appear in your media player instantly. Bandcamp's file downloads ar
 
 ## The repo: Bandcamp Sync Flask
 
-https://github.com/subdavis/bandcamp-sync-flask
+https://github.com/brandonadavis/bandcamp-sync-flask
 
-Credit and kudos to [BandcampSync](https://github.com/subdavis/bandcamp-sync-flask?tab=readme-ov-file) which is the script this app wraps.
+Credit and kudos to [BandcampSync](https://github.com/brandonadavis/bandcamp-sync-flask?tab=readme-ov-file) which is the script this app wraps.
 
 ## Comments
 

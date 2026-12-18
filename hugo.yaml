@@ -1,4 +1,4 @@
-baseURL: "https://subdavis.com/"
+baseURL: "https://brandonadavis.com/"
 languageCode: "en-us"
 title: "Brandon Davis"
 disableKinds: ["taxonomy", "term"]
@@ -14,17 +14,16 @@ outputs:
 
 params:
   author: "Brandon Davis"
-  email: "brandon<span style=\"display:none;\">@gmail.com</span>@subdavis.com"
+  email: "brandon<span style=\"display:none;\">@gmail.com</span>@brandonadavis.com"
   description: "is a professional frontend developer, amateur cyclist, tinkerer, sometimes-sewist, and open-source enthusiast living in Minneapolis."
-  github: "subdavis"
-  twitter: "subdavis"
-  linkedin: "subdavis"
-  bandcamp: "subdavis"
+  github: "brandonadavis"
+  linkedin: "brandonadavis00"
+  bandcamp: "brandonadavis"
   goodreads: "103087534-brandon"
   gpg: "44DD0B074C0F6F91"
   umami_website_id: "bfadb547-f5e5-4a8e-9416-13340a2bfdfd"
   umami_src: "https://umami.subdavis.com/script.js"
-  umami_domain: "subdavis.com"
+  umami_domain: "brandonadavis.com"
 
 build:
   buildStats:
@@ -41,3 +40,6 @@ module:
     - disableWatch: true
       source: hugo_stats.json
       target: assets/notwatching/hugo_stats.json
+security:
+  exec:
+    allow: ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']

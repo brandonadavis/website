@@ -1143,9 +1143,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"subdavis-hugo@workspace:.":
+"brandonadavis-hugo@workspace:.":
   version: 0.0.0-use.local
-  resolution: "subdavis-hugo@workspace:."
+  resolution: "brandonadavis-hugo@workspace:."
   dependencies:
     "@tailwindcss/cli": "npm:^4.1.16"
     tailwindcss: "npm:^4.1.0"

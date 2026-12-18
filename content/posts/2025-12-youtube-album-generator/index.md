@@ -66,7 +66,7 @@ The "album" wont match anything on MusicBrainz, so IMO it's best to keep them in
 
 ## GitHub repository
 
-https://github.com/subdavis/youtube-album-generator
+https://github.com/brandonadavis/youtube-album-generator
 
 ## rsync it to Navidrome
 

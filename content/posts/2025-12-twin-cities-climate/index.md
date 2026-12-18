@@ -79,7 +79,7 @@ You can do a lot using the [DNR Minnesota Climate Explorer](https://climate-expl
 
 ### Data and Analysis Tools
 
-All the data and code used for this post is available on [GitHub](https://github.com/subdavis/subdavis.github.io/tree/main/content/posts/2025-12-twin-cities-climate). I've mainly used Python with Pandas and Chart.js for the visualizations.
+All the data and code used for this post is available on [GitHub](https://github.com/brandonadavis/website/tree/main/content/posts/2025-12-twin-cities-climate). I've mainly used Python with Pandas and Chart.js for the visualizations.
 
 The Minnesota DNR provides histoirical daily climate data going back to the 1870s [on their website](https://www.dnr.state.mn.us/climate/twin_cities/listings.html). The downloads are all broken, but I was able to scrape them directly and explain how in the code repository `README.md`.
 

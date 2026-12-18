@@ -52,7 +52,7 @@ Page footer content goes here.
 
 ### `./layouts/retweets/single.html`
 
-A page render template. Mine can be [seen here](https://github.com/subdavis/subdavis.github.io/blob/main/layouts/retweets/single.html).
+A page render template. Mine can be [seen here](https://github.com/brandonadavis/website/blob/main/layouts/retweets/single.html).
 
 ```html
 {{ define "main" }}
@@ -85,8 +85,8 @@ A page render template. Mine can be [seen here](https://github.com/subdavis/subd
 
 ## Nightly GitHub Action
 
-* Action definition: https://github.com/subdavis/subdavis.github.io/blob/main/.github/workflows/fetch-retweets.yml
-* Run example: https://github.com/subdavis/subdavis.github.io/actions/workflows/fetch-retweets.yml
+* Action definition: https://github.com/brandonadavis/website/blob/main/.github/workflows/fetch-retweets.yml
+* Run example: https://github.com/brandonadavis/website/actions/workflows/fetch-retweets.yml
 
 Runs nightly, and if a change is committed, a new build in CloudFlare Pages is triggered.
 

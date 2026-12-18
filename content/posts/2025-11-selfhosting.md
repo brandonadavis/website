@@ -8,7 +8,7 @@ At some point, every home server operator loses steam. After 6+ years running ~2
 
 If you're anything like me, **docker compose is probably all you need.**
 
-[Here is my full configuration](https://github.com/subdavis/selfhosted)
+[Here is my full configuration](https://github.com/brandonadavis/selfhosted)
 
 ## My needs
 
@@ -66,7 +66,7 @@ Maybe 6-8x per year, AdGuardHome goes down. Last year a slowly failing power sup
 
 If you, too, feel traumatized by `dhcp-option=6`, I recommend giving up on your end user device discovery dreams and dealing with DNS at the router instead.
 
-I run dnsmasq on my Edgerouter, redirect all DNS queries to my adguard instance wit NAT, and have a NAT rule enable/disable switch I can throw to take my AdGuardHome instance out of the critical path of internet access. [I wrote about that here.](https://github.com/subdavis/selfhosted/blob/main/docs/pihole-dnsmasq.md)
+I run dnsmasq on my Edgerouter, redirect all DNS queries to my adguard instance wit NAT, and have a NAT rule enable/disable switch I can throw to take my AdGuardHome instance out of the critical path of internet access. [I wrote about that here.](https://github.com/brandonadavis/selfhosted/blob/main/docs/pihole-dnsmasq.md)
 
 (The NAT rule is necessary regardless of your config because plenty of IoT devices hard-code their DNS anyway. Looking at you, Philips Hue Bridge)
 
@@ -78,7 +78,7 @@ Wireguard config has consumed many hours of my life. The final straw was tweakin
 
 I started out using [CoreOS](https://en.wikipedia.org/wiki/Container_Linux) which turned out to be foolish because it was abandoned about 2 years later.
 
-I also used to do [insane, truly unhinged shit](https://github.com/subdavis/selfhosted/blob/10f6aef418ffadcb3cefca16f3fad604abfb97a2/minio.service) with `systemd`. I believed that `docker compose` was not a valid substitue for an init system, whatever that means. Don't be like me.
+I also used to do [insane, truly unhinged shit](https://github.com/brandonadavis/selfhosted/blob/10f6aef418ffadcb3cefca16f3fad604abfb97a2/minio.service) with `systemd`. I believed that `docker compose` was not a valid substitue for an init system, whatever that means. Don't be like me.
 
 Unnecessary complexity is fine for learning. A particular choice may emerge out of a desire for novelty or fun or curiosity, but be clear-eyed, lest you confuse these indulgences with actual improvements. It's perfectly reasonable to tire of tinkering with complicated setups. Using docker compose isn't admitting defeat.
 

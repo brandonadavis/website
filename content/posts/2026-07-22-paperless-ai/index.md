@@ -45,7 +45,7 @@ But lo and behold, Cloudflare MCP Portals.
 
 ## Deploying it
 
-I made [a detailed guide for setting this up](https://github.com/subdavis/paperless-mcp/blob/main/DEPLOY.md) but here's the gist of it. You don't even need to own a domain inside cloudflare.
+I made [a detailed guide for setting this up](https://github.com/brandonadavis/paperless-mcp/blob/main/DEPLOY.md) but here's the gist of it. You don't even need to own a domain inside cloudflare.
 
 - You have a Streamable HTTP MCP server running in cloudflare workers deployed with wrangler. It holds a token to access your Paperless instance, and translates MCP tool calls into API client calls.
 - You click a bunch of bullshit in the Cloudflare console.
@@ -60,6 +60,6 @@ Then you can get on with the important stuff:
 
 ## References
 
-- Github Repo: https://github.com/subdavis/paperless-mcp
-- Deployment Guide: https://github.com/subdavis/paperless-mcp/blob/main/DEPLOY.md
+- Github Repo: https://github.com/brandonadavis/paperless-mcp
+- Deployment Guide: https://github.com/brandonadavis/paperless-mcp/blob/main/DEPLOY.md
 - Cloudflare Docs: https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/
