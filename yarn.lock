@@ -479,6 +479,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"brandonadavis-hugo@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "brandonadavis-hugo@workspace:."
+  dependencies:
+    "@tailwindcss/cli": "npm:^4.1.16"
+    tailwindcss: "npm:^4.1.0"
+  languageName: unknown
+  linkType: soft
+
 "cacache@npm:^20.0.1":
   version: 20.0.3
   resolution: "cacache@npm:20.0.3"
@@ -1142,15 +1151,6 @@ __metadata:
   checksum: 10c0/405f3a531cd98b013cecb355d63555dca42fd12c7bc6671738aaa9a82882ff41cdf0ef9a2b734ca4f9a760338f114c29d01d9238a65db3ccac27929bd6e6d4b2
   languageName: node
   linkType: hard
-
-"brandonadavis-hugo@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "brandonadavis-hugo@workspace:."
-  dependencies:
-    "@tailwindcss/cli": "npm:^4.1.16"
-    tailwindcss: "npm:^4.1.0"
-  languageName: unknown
-  linkType: soft
 
 "tailwindcss@npm:4.1.18, tailwindcss@npm:^4.1.0":
   version: 4.1.18
