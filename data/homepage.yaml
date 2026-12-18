@@ -2,7 +2,7 @@ projects:
   - title: "Keepass Tusk"
     subtitle: "JavaScript, Webpack"
     img: "tusk-200w.webp"
-    href: "https://brandonadavis.com/Tusk"
+    href: "https://tusk.subdavis.com"
     text: "Tusk is a browser extension for filling passwords from a KeePass database stored in the cloud. I didn't start this project (it began as CKP) but I created a fork with a new UI since the original project lost steam. You can install Tusk for Chrome or Firefox. It is currently in maintenance mode."
 
   - title: "Kobo Book Downloader"
