@@ -275,7 +275,7 @@ source: https://www.youtube.com/watch?v=jIbRto7TQ30
 &lt;p&gt;I want the ability to easily share tagged links to this website, inspired by the blogrolls of yore (shoutout to &lt;a href="https://sethmlarson.dev/blogroll"&gt;sethmlarson&lt;/a&gt;).&lt;/p&gt;
 &lt;p&gt;This is a static hugo site, though. I have no interest in creating a commit just to make new links appear.&lt;/p&gt;
 &lt;h2 id="linkding-my-bookmark-manager"&gt;Linkding, my bookmark manager&lt;/h2&gt;
-&lt;p&gt;Incidentally, I recently spun up a &lt;a href="https://linkding.link"&gt;linkding&lt;/a&gt; instance to unify my bookmark collection and was delighted to discover that it has a &lt;strong&gt;public sharing&lt;/strong&gt; feature. You can see &lt;a href="https://links.subdavis.com/bookmarks/shared"&gt;my shared instance here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Incidentally, I recently spun up a &lt;a href="https://linkding.link"&gt;linkding&lt;/a&gt; instance to unify my bookmark collection and was delighted to discover that it has a &lt;strong&gt;public sharing&lt;/strong&gt; feature. You can see &lt;a href="https://links.radch.net/bookmarks/shared"&gt;my shared instance here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;This is the perfect tool for creating structured link data legible to Hugo!&lt;/p&gt;
 &lt;p&gt;There&amp;rsquo;s &lt;a href="https://linkding.link/api/#bookmarks"&gt;a convenient API&lt;/a&gt; and &lt;code&gt;/api/bookmarks/shared&lt;/code&gt; does not require an auth token.&lt;/p&gt;
 &lt;p&gt;The same thing could probably be &lt;a href="https://docs.linkwarden.app/api/api-introduction"&gt;achieved with Linkwarden&lt;/a&gt;.&lt;/p&gt;
@@ -285,7 +285,7 @@ source: https://www.youtube.com/watch?v=jIbRto7TQ30
 &lt;h2 id="generating-a-hugo-page-from-linkding-data"&gt;Generating a Hugo page from Linkding data&lt;/h2&gt;
 &lt;p&gt;Hugo generates pages from markdown and structured yaml data. I can curl my public bookmarks and write them out as json in the hugo data directory.&lt;/p&gt;
 &lt;h3 id="dataretweetsjson"&gt;&lt;code&gt;./data/retweets.json&lt;/code&gt;&lt;/h3&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl https://links.subdavis.com/api/bookmarks/shared/ &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; jq &amp;gt; data/retweets.json
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl https://links.radch.net/api/bookmarks/shared/ &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; jq &amp;gt; data/retweets.json
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="contentretweetsmd"&gt;&lt;code&gt;content/retweets.md&lt;/code&gt;&lt;/h3&gt;
 &lt;p&gt;A static page definition&lt;/p&gt;
 &lt;pre tabindex="0"&gt;&lt;code&gt;---
@@ -725,7 +725,7 @@ document.addEventListener('DOMContentLoaded', () =&gt; {
 &lt;li&gt;A bunch of network-reachable applications&lt;/li&gt;
 &lt;li&gt;Some reachable over public internet&lt;/li&gt;
 &lt;li&gt;Some behind SSO, IP Whitelist, or both&lt;/li&gt;
-&lt;li&gt;Running as &lt;code&gt;&amp;lt;app&amp;gt;.subdavis.com&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Running as &lt;code&gt;&amp;lt;app&amp;gt;.radch.net&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;Plus DNS filtering via AdGuardHome&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;I no longer value arcane wisdom earned through &lt;a href="https://immich.app/cursed-knowledge"&gt;suffering&lt;/a&gt;.&lt;/p&gt;
