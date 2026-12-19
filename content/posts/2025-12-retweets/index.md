@@ -13,7 +13,7 @@ This is a static hugo site, though. I have no interest in creating a commit just
 
 ## Linkding, my bookmark manager
 
-Incidentally, I recently spun up a [linkding](https://linkding.link) instance to unify my bookmark collection and was delighted to discover that it has a **public sharing** feature.  You can see [my shared instance here](https://links.subdavis.com/bookmarks/shared).
+Incidentally, I recently spun up a [linkding](https://linkding.link) instance to unify my bookmark collection and was delighted to discover that it has a **public sharing** feature.  You can see [my shared instance here](https://links.radch.net/bookmarks/shared).
 
 This is the perfect tool for creating structured link data legible to Hugo!
 
@@ -34,7 +34,7 @@ Hugo generates pages from markdown and structured yaml data. I can curl my publi
 ### `./data/retweets.json`
 
 ```bash
-curl https://links.subdavis.com/api/bookmarks/shared/ | jq > data/retweets.json
+curl https://links.radch.net/api/bookmarks/shared/ | jq > data/retweets.json
 ```
 
 ### `content/retweets.md`
