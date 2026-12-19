@@ -4,4 +4,4 @@ go = "1.25.6"
 
 [tasks.retweet]
 description = "Retweet new tweets from Twitter account"
-run = "curl https://links.subdavis.com/api/bookmarks/shared/ | jq > data/retweets.json"
+run = "curl https://links.radch.net/api/bookmarks/shared/ | jq > data/retweets.json"

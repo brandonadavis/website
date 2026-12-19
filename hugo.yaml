@@ -22,7 +22,7 @@ params:
   goodreads: "103087534-brandon"
   gpg: "44DD0B074C0F6F91"
   umami_website_id: "bfadb547-f5e5-4a8e-9416-13340a2bfdfd"
-  umami_src: "https://umami.subdavis.com/script.js"
+  umami_src: "https://umami.radch.net/script.js"
   umami_domain: "brandonadavis.com"
 
 build:
