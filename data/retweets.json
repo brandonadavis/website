@@ -1,8 +1,29 @@
 {
-  "count": 79,
+  "count": 80,
   "next": null,
   "previous": null,
   "results": [
+    {
+      "id": 693,
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "title": "I'm Exhausted",
+      "description": "I'll most likely end this post by blaming everything on AI",
+      "notes": "",
+      "web_archive_snapshot_url": "https://web.archive.org/web/20261228135235/https://news.ycombinator.com/item?id=51083345",
+      "favicon_url": "https://links.subdavis.com/static/https_news_ycombinator_com.png",
+      "preview_image_url": null,
+      "is_archived": false,
+      "unread": false,
+      "shared": true,
+      "tag_names": [
+        "AI",
+        "Culture"
+      ],
+      "date_added": "2026-12-28T13:52:35.398216Z",
+      "date_modified": "2026-12-28T13:53:05.221983Z",
+      "website_title": null,
+      "website_description": null
+    },
     {
       "id": 692,
       "url": "https://martinfowler.com/fragments/2026-12-21.html",
